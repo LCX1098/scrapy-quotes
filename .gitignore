@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.csv
+*.json
+.env
+venv/
+.venv/
